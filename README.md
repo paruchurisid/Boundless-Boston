@@ -1,4 +1,4 @@
-# T-Recs (Boundless Boston Navigator)
+# T-Recs ( Boston Food Navigator)
 
 A Boston night planner for students: places that are **open at your time, in budget, and reachable there and back**, by foot or by the T before the last train home. Every number shows where it came from (live, cached, demo or unavailable).
 
